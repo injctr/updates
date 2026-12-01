@@ -1,7 +1,7 @@
 [
   {
     "version": {
-      "unity_ads": "Rewarded_Android",
+      "unity_ads": "Interstitial_Android",
       "allow": "no",
       "allow_earning_points": "yes",
       "version": "3.1",
